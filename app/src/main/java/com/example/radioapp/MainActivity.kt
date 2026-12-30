@@ -240,10 +240,10 @@ class MainActivity : AppCompatActivity() {
 
     private fun decodeEntities(value: String): String {
         return value
-            .replace("'", "'")
-            .replace("'", "'")
-            .replace("&", "&")
-            .replace(""", "\"")
+            .replace("&apos;", "'")
+            .replace("&#039;", "'")
+            .replace("&amp;", "&")
+            .replace("&quot;", 34.toChar().toString())
     }
 
     override fun onStop() {
