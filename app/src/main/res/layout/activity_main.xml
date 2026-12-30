@@ -12,7 +12,7 @@
         android:layout_width="250dp"
         android:layout_height="250dp"
         android:scaleType="centerCrop"
-        android:background="#2A2A2A"
+        android:background="#1E1E1E"
         android:contentDescription="Copertina brano in onda"
         android:src="@android:drawable/ic_media_play" />
 
@@ -20,11 +20,32 @@
         android:id="@+id/stationName"
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="24dp"
+        android:layout_marginTop="20dp"
         android:text="Radio Pizzo Calabra"
-        android:textColor="#FFFFFF"
+        android:textColor="#FF0000"
         android:textSize="22sp"
         android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/songTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="In attesa del brano..."
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/artistName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:gravity="center"
+        android:text=""
+        android:textColor="#AAAAAA"
+        android:textSize="14sp" />
 
     <TextView
         android:id="@+id/statusText"
@@ -33,12 +54,12 @@
         android:layout_marginTop="8dp"
         android:text="Pronto"
         android:textColor="#B3B3B3"
-        android:textSize="14sp" />
+        android:textSize="13sp" />
 
     <LinearLayout
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_marginTop="32dp"
+        android:layout_marginTop="28dp"
         android:orientation="horizontal">
 
         <Button
@@ -47,7 +68,7 @@
             android:layout_height="56dp"
             android:text="PLAY"
             android:textColor="#FFFFFF"
-            android:backgroundTint="#1DB954" />
+            android:backgroundTint="#FF0000" />
 
         <Button
             android:id="@+id/stopButton"
